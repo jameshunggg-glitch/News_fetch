@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# macOS
+.DS_Store
+
+# Claude Code local settings
+.claude/
+
+# Output files (generated at runtime)
+output/*.md
